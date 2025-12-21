@@ -1,0 +1,62 @@
+# --------------------
+# VS Code
+# --------------------
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# --------------------
+# OS files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Logs
+# --------------------
+*.log
+logs/
+
+# --------------------
+# Environment files
+# --------------------
+.env
+.env.*
+!.env.example
+
+# --------------------
+# Dependencies
+# --------------------
+node_modules/
+vendor/
+
+# --------------------
+# Build / dist
+# --------------------
+dist/
+build/
+out/
+
+# --------------------
+# Cache / temp
+# --------------------
+.cache/
+.tmp/
+temp/
+
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --------------------
+# Misc
+# --------------------
+coverage/
+*.swp
+*.swo
